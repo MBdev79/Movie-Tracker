@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+:root {
+  
+  --bg: #141c96;          
+  --card: #6079eb;        
+  --text: white;
+  --muted: #94a3b8;       
+  --accent: #f5b301;      
+  --primary: #6366f1;     
+  --radius: 12px;
+
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.navlink {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.15rem;
+  opacity: 0.75;
+  transition: opacity 0.15s ease;
+}
+
+.navlink:hover {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.navlink.active {
+  opacity: 1;
+}
+
+.brand {
+  font-weight: 800;
+}
+
+button:hover {
+  background-color: rgb(175, 186, 245);
+
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3 {
+  color: white;
+}
+
+button {
+  border-radius: var(--radius);
+  border: 1px solid #334155;
+  background-color: var(--card);
+  color: var(--text);
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--primary);
+}
